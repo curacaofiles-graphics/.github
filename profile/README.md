@@ -31,6 +31,10 @@ Being in the Casino Secrets database does not mean that a person, company, domai
 
 All credit for the investigation and the data goes to [Casino Secrets](https://www.lilithwittmann.de/series/casinosecrets/) and its partners. This project only reorganises what they published.
 
+## In the press
+
+Articles and videos about the Casino Secrets investigation are listed in the [repository README](https://github.com/curacaofiles-graphics/curacaofiles_graphics#in-the-press) and in the site's About box.
+
 ## Contribute
 
 - **Know a news video or article about these companies?** [Send us the link](https://github.com/curacaofiles-graphics/curacaofiles_graphics/issues/new?template=media-mention.yml) and we will add it.
